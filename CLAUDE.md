@@ -35,6 +35,14 @@ Volto 18: `make install-volto18` (clones 18.36.0 into `core/` and installs with 
 `pnpm-lock.yaml` stays Volto 19's), then the same commands. `make clean install` goes back to 19. CI runs
 both (a `volto: [19, 18]` matrix).
 
+## Releasing
+
+`.github/workflows/release.yml` publishes to npm with provenance when a GitHub release is published. The
+tag is the bare version (`0.1.0`) and must equal `packages/volto-silverpoint/package.json`. Before
+tagging, run `uvx towncrier build --yes --version X.Y.Z` in the package, copy its `CHANGELOG.md` to the
+root, and set both `package.json` versions. The workflow uses the `NPM_TOKEN` secret until npm's trusted
+publishing is set up for it.
+
 ## Layout
 
 - `packages/volto-silverpoint/src/components/Block/`: `Edit` (paste, upload or File item, preselection,
