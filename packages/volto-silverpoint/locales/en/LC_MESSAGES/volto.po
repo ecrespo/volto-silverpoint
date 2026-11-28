@@ -1,0 +1,992 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: volto-silverpoint\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Default: "Activity grid"
+msgid "chart.activity-grid"
+msgstr "Activity grid"
+
+#. Default: "Area chart"
+msgid "chart.area-chart"
+msgstr "Area chart"
+
+#. Default: "Bar chart"
+msgid "chart.bar-chart"
+msgstr "Bar chart"
+
+#. Default: "Beeswarm chart"
+msgid "chart.beeswarm-chart"
+msgstr "Beeswarm chart"
+
+#. Default: "Box plot chart"
+msgid "chart.box-plot-chart"
+msgstr "Box plot chart"
+
+#. Default: "Bubble chart"
+msgid "chart.bubble-chart"
+msgstr "Bubble chart"
+
+#. Default: "Bullet chart"
+msgid "chart.bullet-chart"
+msgstr "Bullet chart"
+
+#. Default: "Bump chart"
+msgid "chart.bump-chart"
+msgstr "Bump chart"
+
+#. Default: "Candlestick chart"
+msgid "chart.candlestick-chart"
+msgstr "Candlestick chart"
+
+#. Default: "Chord ring"
+msgid "chart.chord-ring"
+msgstr "Chord ring"
+
+#. Default: "Composed chart"
+msgid "chart.composed-chart"
+msgstr "Composed chart"
+
+#. Default: "Connected scatter chart"
+msgid "chart.connected-scatter-chart"
+msgstr "Connected scatter chart"
+
+#. Default: "Contour chart"
+msgid "chart.contour-chart"
+msgstr "Contour chart"
+
+#. Default: "Coxcomb chart"
+msgid "chart.coxcomb-chart"
+msgstr "Coxcomb chart"
+
+#. Default: "Delaunay chart"
+msgid "chart.delaunay-chart"
+msgstr "Delaunay chart"
+
+#. Default: "Density bin chart"
+msgid "chart.density-bin-chart"
+msgstr "Density bin chart"
+
+#. Default: "Diverging bar chart"
+msgid "chart.diverging-bar-chart"
+msgstr "Diverging bar chart"
+
+#. Default: "Donut chart"
+msgid "chart.donut-chart"
+msgstr "Donut chart"
+
+#. Default: "Dumbbell chart"
+msgid "chart.dumbbell-chart"
+msgstr "Dumbbell chart"
+
+#. Default: "ECDF chart"
+msgid "chart.ecdf-chart"
+msgstr "ECDF chart"
+
+#. Default: "Error bar chart"
+msgid "chart.error-bar-chart"
+msgstr "Error bar chart"
+
+#. Default: "Funnel chart"
+msgid "chart.funnel-chart"
+msgstr "Funnel chart"
+
+#. Default: "Gauge arc"
+msgid "chart.gauge-arc"
+msgstr "Gauge arc"
+
+#. Default: "Heatmap chart"
+msgid "chart.heatmap-chart"
+msgstr "Heatmap chart"
+
+#. Default: "Histogram chart"
+msgid "chart.histogram-chart"
+msgstr "Histogram chart"
+
+#. Default: "Interval chart"
+msgid "chart.interval-chart"
+msgstr "Interval chart"
+
+#. Default: "KPI card"
+msgid "chart.kpi-card"
+msgstr "KPI card"
+
+#. Default: "Line chart"
+msgid "chart.line-chart"
+msgstr "Line chart"
+
+#. Default: "Lollipop chart"
+msgid "chart.lollipop-chart"
+msgstr "Lollipop chart"
+
+#. Default: "Marimekko chart"
+msgid "chart.marimekko-chart"
+msgstr "Marimekko chart"
+
+#. Default: "Meter chart"
+msgid "chart.meter-chart"
+msgstr "Meter chart"
+
+#. Default: "Network chart"
+msgid "chart.network-chart"
+msgstr "Network chart"
+
+#. Default: "Parallel coordinates chart"
+msgid "chart.parallel-coordinates-chart"
+msgstr "Parallel coordinates chart"
+
+#. Default: "Polar bar chart"
+msgid "chart.polar-bar-chart"
+msgstr "Polar bar chart"
+
+#. Default: "Polar line chart"
+msgid "chart.polar-line-chart"
+msgstr "Polar line chart"
+
+#. Default: "Polar scatter chart"
+msgid "chart.polar-scatter-chart"
+msgstr "Polar scatter chart"
+
+#. Default: "Pyramid chart"
+msgid "chart.pyramid-chart"
+msgstr "Pyramid chart"
+
+#. Default: "Radar chart"
+msgid "chart.radar-chart"
+msgstr "Radar chart"
+
+#. Default: "Radial arc group"
+msgid "chart.radial-arc-group"
+msgstr "Radial arc group"
+
+#. Default: "Radial rings"
+msgid "chart.radial-rings"
+msgstr "Radial rings"
+
+#. Default: "Range band chart"
+msgid "chart.range-band-chart"
+msgstr "Range band chart"
+
+#. Default: "Ridgeline chart"
+msgid "chart.ridgeline-chart"
+msgstr "Ridgeline chart"
+
+#. Default: "Sankey chart"
+msgid "chart.sankey-chart"
+msgstr "Sankey chart"
+
+#. Default: "Scatter chart"
+msgid "chart.scatter-chart"
+msgstr "Scatter chart"
+
+#. Default: "Slope chart"
+msgid "chart.slope-chart"
+msgstr "Slope chart"
+
+#. Default: "Squarified treemap"
+msgid "chart.squarified-treemap"
+msgstr "Squarified treemap"
+
+#. Default: "Stacked bar chart"
+msgid "chart.stacked-bar-chart"
+msgstr "Stacked bar chart"
+
+#. Default: "Step chart"
+msgid "chart.step-chart"
+msgstr "Step chart"
+
+#. Default: "Stream chart"
+msgid "chart.stream-chart"
+msgstr "Stream chart"
+
+#. Default: "Sunburst chart"
+msgid "chart.sunburst-chart"
+msgstr "Sunburst chart"
+
+#. Default: "Tree chart"
+msgid "chart.tree-chart"
+msgstr "Tree chart"
+
+#. Default: "Vector field chart"
+msgid "chart.vector-field-chart"
+msgstr "Vector field chart"
+
+#. Default: "Violin chart"
+msgid "chart.violin-chart"
+msgstr "Violin chart"
+
+#. Default: "Waffle chart"
+msgid "chart.waffle-chart"
+msgstr "Waffle chart"
+
+#. Default: "Waterfall chart"
+msgid "chart.waterfall-chart"
+msgstr "Waterfall chart"
+
+#. Default: "Wind rose"
+msgid "chart.wind-rose"
+msgstr "Wind rose"
+
+#. Default: "Areas"
+msgid "family.areas"
+msgstr "Areas"
+
+#. Default: "Bars"
+msgid "family.bars"
+msgstr "Bars"
+
+#. Default: "Distributions comparisons"
+msgid "family.distributions-comparisons"
+msgstr "Distributions comparisons"
+
+#. Default: "Fields networks"
+msgid "family.fields-networks"
+msgstr "Fields networks"
+
+#. Default: "Flows"
+msgid "family.flows"
+msgstr "Flows"
+
+#. Default: "Hierarchies dimensions"
+msgid "family.hierarchies-dimensions"
+msgstr "Hierarchies dimensions"
+
+#. Default: "Lines"
+msgid "family.lines"
+msgstr "Lines"
+
+#. Default: "Points grids"
+msgid "family.points-grids"
+msgstr "Points grids"
+
+#. Default: "Radial"
+msgid "family.radial"
+msgstr "Radial"
+
+#. Default: "Cyanotype"
+msgid "ground.cyanotype"
+msgstr "Cyanotype"
+
+#. Default: "Silverpoint"
+msgid "ground.silverpoint"
+msgstr "Silverpoint"
+
+#. Default: "Ink"
+msgid "mode.ink"
+msgstr "Ink"
+
+#. Default: "Precision"
+msgid "mode.precision"
+msgstr "Precision"
+
+#. Default: "Arrows"
+msgid "option.arrows"
+msgstr "Arrows"
+
+#. Default: "Axis"
+msgid "option.axis"
+msgstr "Axis"
+
+#. Default: "Badge"
+msgid "option.badge"
+msgstr "Badge"
+
+#. Default: "Bandwidth"
+msgid "option.bandwidth"
+msgstr "Bandwidth"
+
+#. Default: "Bin shape"
+msgid "option.binShape"
+msgstr "Bin shape"
+
+#. Default: "Bin size"
+msgid "option.binSize"
+msgstr "Bin size"
+
+#. Default: "Caption"
+msgid "option.caption"
+msgstr "Caption"
+
+#. Default: "Cells"
+msgid "option.cells"
+msgstr "Cells"
+
+#. Default: "Center label"
+msgid "option.centerLabel"
+msgstr "Center label"
+
+#. Default: "Center value"
+msgid "option.centerValue"
+msgstr "Center value"
+
+#. Default: "Chrome"
+msgid "option.chrome"
+msgstr "Chrome"
+
+#. Default: "Columns"
+msgid "option.columns"
+msgstr "Columns"
+
+#. Default: "Connect nulls"
+msgid "option.connectNulls"
+msgstr "Connect nulls"
+
+#. Default: "Cumulative"
+msgid "option.cumulative"
+msgstr "Cumulative"
+
+#. Default: "Curve"
+msgid "option.curve"
+msgstr "Curve"
+
+#. Default: "Data table"
+msgid "option.dataTable"
+msgstr "Data table"
+
+#. Default: "Delta"
+msgid "option.delta"
+msgstr "Delta"
+
+#. Default: "Delta tone"
+msgid "option.deltaTone"
+msgstr "Delta tone"
+
+#. Default: "Depth"
+msgid "option.depth"
+msgstr "Depth"
+
+#. Default: "Description"
+msgid "option.description"
+msgstr "Description"
+
+#. Default: "End marker"
+msgid "option.endMarker"
+msgstr "End marker"
+
+#. Default: "Filled"
+msgid "option.filled"
+msgstr "Filled"
+
+#. Default: "Footer, left"
+msgid "option.footerLeft"
+msgstr "Footer, left"
+
+#. Default: "Footer, right"
+msgid "option.footerRight"
+msgstr "Footer, right"
+
+#. Default: "Hatch fill"
+msgid "option.hatchFill"
+msgstr "Hatch fill"
+
+#. Default: "Iterations"
+msgid "option.iterations"
+msgstr "Iterations"
+
+#. Default: "Label"
+msgid "option.label"
+msgstr "Label"
+
+#. Default: "Legend"
+msgid "option.legend"
+msgstr "Legend"
+
+#. Default: "Locale"
+msgid "option.locale"
+msgstr "Locale"
+
+#. Default: "Max categories"
+msgid "option.maxCategories"
+msgstr "Max categories"
+
+#. Default: "Mesh"
+msgid "option.mesh"
+msgstr "Mesh"
+
+#. Default: "Metric"
+msgid "option.metric"
+msgstr "Metric"
+
+#. Default: "Neutral"
+msgid "option.neutral"
+msgstr "Neutral"
+
+#. Default: "Order"
+msgid "option.order"
+msgstr "Order"
+
+#. Default: "Orientation"
+msgid "option.orientation"
+msgstr "Orientation"
+
+#. Default: "Outliers"
+msgid "option.outliers"
+msgstr "Outliers"
+
+#. Default: "Overlap"
+msgid "option.overlap"
+msgstr "Overlap"
+
+#. Default: "Percent"
+msgid "option.percent"
+msgstr "Percent"
+
+#. Default: "Period"
+msgid "option.period"
+msgstr "Period"
+
+#. Default: "Quartiles"
+msgid "option.quartiles"
+msgstr "Quartiles"
+
+#. Default: "Radius"
+msgid "option.radius"
+msgstr "Radius"
+
+#. Default: "Readout"
+msgid "option.readout"
+msgstr "Readout"
+
+#. Default: "Reference"
+msgid "option.reference"
+msgstr "Reference"
+
+#. Default: "Root id"
+msgid "option.rootId"
+msgstr "Root id"
+
+#. Default: "Scale"
+msgid "option.scale"
+msgstr "Scale"
+
+#. Default: "Scale max"
+msgid "option.scaleMax"
+msgstr "Scale max"
+
+#. Default: "Sectors"
+msgid "option.sectors"
+msgstr "Sectors"
+
+#. Default: "Series"
+msgid "option.series"
+msgstr "Series"
+
+#. Default: "Show line"
+msgid "option.showLine"
+msgstr "Show line"
+
+#. Default: "Sort"
+msgid "option.sort"
+msgstr "Sort"
+
+#. Default: "Source"
+msgid "option.source"
+msgstr "Source"
+
+#. Default: "Stacked"
+msgid "option.stacked"
+msgstr "Stacked"
+
+#. Default: "Start angle"
+msgid "option.startAngle"
+msgstr "Start angle"
+
+#. Default: "Step"
+msgid "option.step"
+msgstr "Step"
+
+#. Default: "Title"
+msgid "option.title"
+msgstr "Title"
+
+#. Default: "Unit"
+msgid "option.unit"
+msgstr "Unit"
+
+#. Default: "Value"
+msgid "option.value"
+msgstr "Value"
+
+#. Default: "Weeks"
+msgid "option.weeks"
+msgstr "Weeks"
+
+#. Default: "Whisker"
+msgid "option.whisker"
+msgstr "Whisker"
+
+#. Default: "Indigo"
+msgid "palette.indigo"
+msgstr "Indigo"
+
+#. Default: "Iron gall"
+msgid "palette.ironGall"
+msgstr "Iron gall"
+
+#. Default: "Sanguine"
+msgid "palette.sanguine"
+msgstr "Sanguine"
+
+#. Default: "Sepia"
+msgid "palette.sepia"
+msgstr "Sepia"
+
+#. Default: "Silverpoint"
+msgid "palette.silverpoint"
+msgstr "Silverpoint"
+
+#. Default: "Verdigris"
+msgid "palette.verdigris"
+msgstr "Verdigris"
+
+#. Default: "Actual"
+msgid "role.actual"
+msgstr "Actual"
+
+#. Default: "Angle"
+msgid "role.angle"
+msgstr "Angle"
+
+#. Default: "Bar"
+msgid "role.bar"
+msgstr "Bar"
+
+#. Default: "Base"
+msgid "role.base"
+msgstr "Base"
+
+#. Default: "Bearing"
+msgid "role.bearing"
+msgstr "Bearing"
+
+#. Default: "Close"
+msgid "role.close"
+msgstr "Close"
+
+#. Default: "Column"
+msgid "role.column"
+msgstr "Column"
+
+#. Default: "Count"
+msgid "role.count"
+msgstr "Count"
+
+#. Default: "Date"
+msgid "role.date"
+msgstr "Date"
+
+#. Default: "Delta"
+msgid "role.delta"
+msgstr "Delta"
+
+#. Default: "Dimensions"
+msgid "role.dimensions"
+msgstr "Dimensions"
+
+#. Default: "End"
+msgid "role.end"
+msgstr "End"
+
+#. Default: "Estimate"
+msgid "role.estimate"
+msgstr "Estimate"
+
+#. Default: "Group"
+msgid "role.group"
+msgstr "Group"
+
+#. Default: "High"
+msgid "role.high"
+msgstr "High"
+
+#. Default: "Id"
+msgid "role.id"
+msgstr "Id"
+
+#. Default: "Label"
+msgid "role.label"
+msgstr "Label"
+
+#. Default: "Lane"
+msgid "role.lane"
+msgstr "Lane"
+
+#. Default: "Level"
+msgid "role.level"
+msgstr "Level"
+
+#. Default: "Levels"
+msgid "role.levels"
+msgstr "Levels"
+
+#. Default: "Line"
+msgid "role.line"
+msgstr "Line"
+
+#. Default: "Low"
+msgid "role.low"
+msgstr "Low"
+
+#. Default: "Name"
+msgid "role.name"
+msgstr "Name"
+
+#. Default: "Open"
+msgid "role.open"
+msgstr "Open"
+
+#. Default: "Parent"
+msgid "role.parent"
+msgstr "Parent"
+
+#. Default: "Percent"
+msgid "role.percent"
+msgstr "Percent"
+
+#. Default: "Radius"
+msgid "role.radius"
+msgstr "Radius"
+
+#. Default: "Row"
+msgid "role.row"
+msgstr "Row"
+
+#. Default: "Secondary"
+msgid "role.secondary"
+msgstr "Secondary"
+
+#. Default: "Segment"
+msgid "role.segment"
+msgstr "Segment"
+
+#. Default: "Series"
+msgid "role.series"
+msgstr "Series"
+
+#. Default: "Size"
+msgid "role.size"
+msgstr "Size"
+
+#. Default: "Source"
+msgid "role.source"
+msgstr "Source"
+
+#. Default: "Stage"
+msgid "role.stage"
+msgstr "Stage"
+
+#. Default: "Start"
+msgid "role.start"
+msgstr "Start"
+
+#. Default: "Step"
+msgid "role.step"
+msgstr "Step"
+
+#. Default: "Subject"
+msgid "role.subject"
+msgstr "Subject"
+
+#. Default: "Target"
+msgid "role.target"
+msgstr "Target"
+
+#. Default: "Time"
+msgid "role.time"
+msgstr "Time"
+
+#. Default: "Title"
+msgid "role.title"
+msgstr "Title"
+
+#. Default: "Tone"
+msgid "role.tone"
+msgstr "Tone"
+
+#. Default: "U"
+msgid "role.u"
+msgstr "U"
+
+#. Default: "V"
+msgid "role.v"
+msgstr "V"
+
+#. Default: "Value"
+msgid "role.value"
+msgstr "Value"
+
+#. Default: "Values"
+msgid "role.values"
+msgstr "Values"
+
+#. Default: "Width"
+msgid "role.width"
+msgstr "Width"
+
+#. Default: "X"
+msgid "role.x"
+msgstr "X"
+
+#. Default: "Y"
+msgid "role.y"
+msgstr "Y"
+
+#. Default: "Blue"
+msgid "substrate.blue"
+msgstr "Blue"
+
+#. Default: "Cream"
+msgid "substrate.cream"
+msgstr "Cream"
+
+#. Default: "Green"
+msgid "substrate.green"
+msgstr "Green"
+
+#. Default: "Ochre"
+msgid "substrate.ochre"
+msgstr "Ochre"
+
+#. Default: "Prussian"
+msgid "substrate.prussian"
+msgstr "Prussian"
+
+#. Default: "Silverpoint chart"
+msgid "ui.block.title"
+msgstr "Silverpoint chart"
+
+#. Default: "Loading the table…"
+msgid "ui.data.loading"
+msgstr "Loading the table…"
+
+#. Default: "This block has no table yet."
+msgid "ui.data.none"
+msgstr "This block has no table yet."
+
+#. Default: "Paste a table as CSV or JSON"
+msgid "ui.data.paste"
+msgstr "Paste a table as CSV or JSON"
+
+#. Default: "{count} rows, {columns} columns"
+msgid "ui.data.rows"
+msgstr "{count} rows, {columns} columns"
+
+#. Default: "The table has {count} rows; a block keeps up to {cap}. Upload the file as a File item and choose it in “Table file”."
+msgid "ui.data.tooMany"
+msgstr "The table has {count} rows; a block keeps up to {cap}. Upload the file as a File item and choose it in “Table file”."
+
+#. Default: "The table could not be read: {reason}"
+msgid "ui.data.unreadable"
+msgstr "The table could not be read: {reason}"
+
+#. Default: "or upload a CSV or JSON file"
+msgid "ui.data.upload"
+msgstr "or upload a CSV or JSON file"
+
+#. Default: "Default"
+msgid "ui.default"
+msgstr "Default"
+
+#. Default: "Chart type"
+msgid "ui.field.chart"
+msgstr "Chart type"
+
+#. Default: "Table file"
+msgid "ui.field.file"
+msgstr "Table file"
+
+#. Default: "A File item holding CSV or JSON, read when the block renders. Use it for tables over 2,000 rows."
+msgid "ui.field.file.description"
+msgstr "A File item holding CSV or JSON, read when the block renders. Use it for tables over 2,000 rows."
+
+#. Default: "Ground"
+msgid "ui.field.ground"
+msgstr "Ground"
+
+#. Default: "Mode"
+msgid "ui.field.mode"
+msgstr "Mode"
+
+#. Default: "Palette"
+msgid "ui.field.palette"
+msgstr "Palette"
+
+#. Default: "Substrate"
+msgid "ui.field.substrate"
+msgstr "Substrate"
+
+#. Default: "Appearance"
+msgid "ui.fieldset.appearance"
+msgstr "Appearance"
+
+#. Default: "Chart"
+msgid "ui.fieldset.chart"
+msgstr "Chart"
+
+#. Default: "Data"
+msgid "ui.fieldset.data"
+msgstr "Data"
+
+#. Default: "Chart options"
+msgid "ui.fieldset.options"
+msgstr "Chart options"
+
+#. Default: "Columns"
+msgid "ui.fieldset.roles"
+msgstr "Columns"
+
+#. Default: "View"
+msgid "ui.fieldset.view"
+msgstr "View"
+
+#. Default: "Column for {role}"
+msgid "ui.role.column"
+msgstr "Column for {role}"
+
+#. Default: "Columns for {role}"
+msgid "ui.role.columns"
+msgstr "Columns for {role}"
+
+#. Default: "After"
+msgid "value.after"
+msgstr "After"
+
+#. Default: "All"
+msgid "value.all"
+msgstr "All"
+
+#. Default: "Arrow"
+msgid "value.arrow"
+msgstr "Arrow"
+
+#. Default: "Ascending"
+msgid "value.ascending"
+msgstr "Ascending"
+
+#. Default: "Bare"
+msgid "value.bare"
+msgstr "Bare"
+
+#. Default: "Before"
+msgid "value.before"
+msgstr "Before"
+
+#. Default: "Card"
+msgid "value.card"
+msgstr "Card"
+
+#. Default: "Columns"
+msgid "value.columns"
+msgstr "Columns"
+
+#. Default: "Date"
+msgid "value.date"
+msgstr "Date"
+
+#. Default: "Delaunay"
+msgid "value.delaunay"
+msgstr "Delaunay"
+
+#. Default: "Descending"
+msgid "value.descending"
+msgstr "Descending"
+
+#. Default: "Dot"
+msgid "value.dot"
+msgstr "Dot"
+
+#. Default: "Down"
+msgid "value.down"
+msgstr "Down"
+
+#. Default: "Flat"
+msgid "value.flat"
+msgstr "Flat"
+
+#. Default: "Grid"
+msgid "value.grid"
+msgstr "Grid"
+
+#. Default: "Hexagon"
+msgid "value.hexagon"
+msgstr "Hexagon"
+
+#. Default: "Hidden"
+msgid "value.hidden"
+msgstr "Hidden"
+
+#. Default: "Horizontal"
+msgid "value.horizontal"
+msgstr "Horizontal"
+
+#. Default: "Linear"
+msgid "value.linear"
+msgstr "Linear"
+
+#. Default: "Middle"
+msgid "value.middle"
+msgstr "Middle"
+
+#. Default: "Monotone"
+msgid "value.monotone"
+msgstr "Monotone"
+
+#. Default: "Natural"
+msgid "value.natural"
+msgstr "Natural"
+
+#. Default: "None"
+msgid "value.none"
+msgstr "None"
+
+#. Default: "Number"
+msgid "value.number"
+msgstr "Number"
+
+#. Default: "Per shape"
+msgid "value.per-shape"
+msgstr "Per shape"
+
+#. Default: "Points"
+msgid "value.points"
+msgstr "Points"
+
+#. Default: "Primary"
+msgid "value.primary"
+msgstr "Primary"
+
+#. Default: "Rect"
+msgid "value.rect"
+msgstr "Rect"
+
+#. Default: "Rows"
+msgid "value.rows"
+msgstr "Rows"
+
+#. Default: "Step"
+msgid "value.step"
+msgstr "Step"
+
+#. Default: "Tile"
+msgid "value.tile"
+msgstr "Tile"
+
+#. Default: "Up"
+msgid "value.up"
+msgstr "Up"
+
+#. Default: "Vertical"
+msgid "value.vertical"
+msgstr "Vertical"
+
+#. Default: "Visible"
+msgid "value.visible"
+msgstr "Visible"
+
+#. Default: "Voronoi"
+msgid "value.voronoi"
+msgstr "Voronoi"

@@ -1,0 +1,72 @@
+{
+  "name": "volto-silverpoint",
+  "version": "0.1.0",
+  "description": "A Volto block that draws silverpoint charts from a pasted, uploaded or referenced table.",
+  "main": "src/index.ts",
+  "license": "MIT",
+  "keywords": [
+    "volto-addon",
+    "volto",
+    "plone",
+    "react"
+  ],
+  "author": "Ernesto Crespo",
+  "homepage": "https://github.com/ecrespo/volto-silverpoint#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ecrespo/volto-silverpoint.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "i18n": "rm -rf build/messages && NODE_ENV=production i18n --addon",
+    "dry-release": "release-it --dry-run",
+    "release": "release-it",
+    "release-major-alpha": "release-it major --preRelease=alpha",
+    "release-alpha": "release-it --preRelease=alpha",
+    "generate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/make-schema.ts",
+    "check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/make-schema.ts --check && node scripts/vendor.mjs --check",
+    "conformance": "node scripts/conformance.mjs",
+    "typecheck": "tsc --noEmit -p .",
+    "test": "vitest run"
+  },
+  "addons": [],
+  "theme": "",
+  "dependencies": {
+    "@silverpoint/react": "0.10.1",
+    "@silverpoint/core": "0.10.1",
+    "@silverpoint/grounds": "0.10.1",
+    "@silverpoint/fonts": "0.10.1",
+    "@loadable/component": "^5.16.4"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-intl": "*"
+  },
+  "devDependencies": {
+    "@plone/registry": "workspace:*",
+    "@plone/scripts": "workspace:*",
+    "@plone/types": "workspace:*",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.3",
+    "@testing-library/react": "^16.2.0",
+    "release-it": "^19.0.5",
+    "vitest": "^3.1.2",
+    "react-intl": "3.12.1",
+    "@types/loadable__component": "^5.13.10"
+  },
+  "silverpoint": {
+    "line": "0.10",
+    "engine": "0.10.1"
+  },
+  "files": [
+    "src",
+    "vendor/embed",
+    "locales",
+    "README.md",
+    "CHANGELOG.md"
+  ]
+}

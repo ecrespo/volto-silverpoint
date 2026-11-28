@@ -1,0 +1,40 @@
+.*project
+.settings/
+.vscode
+*~
+acceptance/cypress/videos/
+acceptance/node_modules
+.storybook-build
+build
+/core
+node_modules
+results
+yarn.lock
+/public
+acceptance/test-results
+acceptance/playwright-report
+test-results
+.idea/
+
+
+# Playwright (acceptance/), wherever it is run from
+playwright-report/
+blob-report/
+playwright/.cache/
+# Cypress, kept from the template but unused (VOL-D2)
+cypress/videos/
+cypress/screenshots/
+# release-it: the changelog draft, and the README copied into the package for publishing
+.changelog.draft
+packages/volto-silverpoint/README.md
+# coverage, logs, environment, OS
+coverage/
+*.log
+.env
+.env.*
+.DS_Store
+# local agent and code-index state
+.codegraph/
+graphify-out/
+.serena/
+.claude/settings.local.json

@@ -1,0 +1,9 @@
+{
+    "title": "Silverpoint for Volto",
+    "frontend_addon_name": "volto-silverpoint",
+    "description": "A Volto block that draws silverpoint charts.",
+    "author": "Ernesto Crespo",
+    "email": "ecrespo@gmail.com",
+    "github_organization": "ecrespo",
+    "__template__": "frontend_addon"
+}
