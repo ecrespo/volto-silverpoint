@@ -6,3 +6,8 @@ updates:
     schedule:
       # Check for updates to GitHub Actions every week
       interval: "weekly"
+    # The Changelog workflow skips PRs with "skip changelog": a dependency bump has no news fragment.
+    labels:
+      - "dependencies"
+      - "github_actions"
+      - "skip changelog"
