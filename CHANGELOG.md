@@ -8,6 +8,13 @@
 
 <!-- towncrier release notes start -->
 
+## 0.2.0 (2026-11-28)
+
+
+### Feature
+
+- Draw with silverpoint 0.11.2, and take `@silverpoint/embed` from npm as a dependency instead of a vendored copy. @ecrespo 
+
 ## 0.1.0 (2026-11-27)
 
 

@@ -1,6 +1,6 @@
 {
   "name": "volto-silverpoint",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A Volto block that draws silverpoint charts from a pasted, uploaded or referenced table.",
   "main": "src/index.ts",
   "license": "MIT",
@@ -26,7 +26,7 @@
     "release-major-alpha": "release-it major --preRelease=alpha",
     "release-alpha": "release-it --preRelease=alpha",
     "generate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/make-schema.ts",
-    "check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/make-schema.ts --check && node scripts/vendor.mjs --check",
+    "check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/make-schema.ts --check && node scripts/pins.mjs",
     "conformance": "node scripts/conformance.mjs",
     "typecheck": "tsc --noEmit -p .",
     "test": "vitest run"
@@ -34,10 +34,11 @@
   "addons": [],
   "theme": "",
   "dependencies": {
-    "@silverpoint/react": "0.10.1",
-    "@silverpoint/core": "0.10.1",
-    "@silverpoint/grounds": "0.10.1",
-    "@silverpoint/fonts": "0.10.1",
+    "@silverpoint/react": "0.11.2",
+    "@silverpoint/core": "0.11.2",
+    "@silverpoint/grounds": "0.11.2",
+    "@silverpoint/fonts": "0.11.2",
+    "@silverpoint/embed": "0.11.2",
     "@loadable/component": "^5.16.4"
   },
   "peerDependencies": {
@@ -59,12 +60,11 @@
     "@types/loadable__component": "^5.13.10"
   },
   "silverpoint": {
-    "line": "0.10",
-    "engine": "0.10.1"
+    "line": "0.11",
+    "engine": "0.11.2"
   },
   "files": [
     "src",
-    "vendor/embed",
     "locales",
     "README.md",
     "CHANGELOG.md"

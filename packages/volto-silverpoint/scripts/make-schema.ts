@@ -1,9 +1,10 @@
-// VOL-DD-01, H-3 (VOL-T-03, VOL-T-07): from vendor/embed/host-catalog.json — the block's schema
+// VOL-DD-01, H-3 (VOL-T-03, VOL-T-07): from @silverpoint/embed/host-catalog.json — the block's schema
 // fragments per chart (src/schema.generated.ts), the catalog's messages (src/messages.generated.ts),
 // the lazy component map (src/components.generated.ts) and the en/es catalogs (locales/*/volto.po).
 // `--check` fails when a written file differs from a fresh generation.
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 
 interface Role { id: string; prop: string | null; label: string; kind: string; dataType: string; required: boolean; multiple: boolean }
@@ -42,7 +43,7 @@ const po = (entries: Record<string, string>, language: string) => [
 ].join('\n');
 
 export function outputs(): Map<string, string> {
-  const catalog = JSON.parse(readFileSync(`${ROOT}vendor/embed/host-catalog.json`, 'utf8'));
+  const catalog = JSON.parse(readFileSync(createRequire(import.meta.url).resolve('@silverpoint/embed/host-catalog.json'), 'utf8'));
   const charts = (catalog.charts as Chart[]).filter((c) => c.binding !== 'none').sort((a, b) => FAMILY_ORDER.indexOf(a.family) - FAMILY_ORDER.indexOf(b.family) || a.title.localeCompare(b.title));
   const ui = JSON.parse(readFileSync(`${ROOT}locales/en.ui.json`, 'utf8'));
   const es = JSON.parse(readFileSync(`${ROOT}locales/es.catalog.json`, 'utf8'));
