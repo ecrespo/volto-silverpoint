@@ -40,8 +40,9 @@ both (a `volto: [19, 18]` matrix).
 `.github/workflows/release.yml` publishes to npm with provenance when a GitHub release is published. The
 tag is the bare version (`0.1.0`) and must equal `packages/volto-silverpoint/package.json`. Before
 tagging, run `uvx towncrier build --yes --version X.Y.Z` in the package, copy its `CHANGELOG.md` to the
-root, and set both `package.json` versions. The workflow uses the `NPM_TOKEN` secret until npm's trusted
-publishing is set up for it.
+root, and set both `package.json` versions. npm authenticates the workflow by trusted publishing (OIDC:
+`ecrespo` / `volto-silverpoint` / `release.yml`, no environment), so there is no npm token. Renaming the
+workflow file breaks publishing until the npm setting is changed to match.
 
 ## Layout
 
