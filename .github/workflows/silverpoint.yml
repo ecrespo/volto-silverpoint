@@ -16,7 +16,7 @@ jobs:
         volto: ['19', '18']
     name: checks (Volto ${{ matrix.volto }})
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v5
         with:
@@ -35,7 +35,7 @@ jobs:
         volto: ['19', '18']
     name: acceptance (Volto ${{ matrix.volto }})
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v5
         with:
