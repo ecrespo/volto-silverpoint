@@ -15,11 +15,11 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           ref: ${{ github.event.release.tag_name }}
-      - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v5
+      - uses: pnpm/action-setup@fc06bc1257f339d1d5d8b3a19a8cae5388b55320 # v4.4.0
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
         with:
           node-version: 22
           registry-url: https://registry.npmjs.org
@@ -38,6 +38,6 @@ jobs:
         working-directory: packages/volto-silverpoint
         run: cp ../../README.md . && pnpm pack --pack-destination "$RUNNER_TEMP"
       - name: Publish with provenance
-        run: npm install -g npm@latest && npm publish "$RUNNER_TEMP"/volto-silverpoint-*.tgz --provenance --access public
+        run: npm install -g npm@11.6.2 && npm publish "$RUNNER_TEMP"/volto-silverpoint-*.tgz --provenance --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
