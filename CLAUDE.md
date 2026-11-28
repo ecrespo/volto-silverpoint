@@ -18,9 +18,8 @@ the four files are its split, unchanged.
 
 ## Status
 
-VOL-T-01..08 are done (2026-11-21), and so is VOL-T-02's Volto 18 half (2026-11-27, on 18.36.0). The
-ledger and the deviations (VOL-D1..D5) are in `specs/tasks.md`. Open: VOL-T-09's release `0.1.0` (the
-README is done).
+Every task, VOL-T-01..09, is done. `volto-silverpoint@0.1.0` is on npm with provenance (2026-11-28), on
+Volto 18 (18.36.0) and 19 (19.8.1). The ledger and the deviations (VOL-D1..D5) are in `specs/tasks.md`.
 
 ```sh
 make install
