@@ -1,6 +1,6 @@
 {
   "name": "volto-silverpoint",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A Volto block that draws silverpoint charts from a pasted, uploaded or referenced table.",
   "main": "src/index.ts",
   "license": "MIT",

@@ -18,9 +18,9 @@ the four files are its split, unchanged.
 
 ## Status
 
-Every task, VOL-T-01..09, is done. `volto-silverpoint@0.1.0` is on npm with provenance (2026-11-28), on
-Volto 18 (18.36.0) and 19 (19.8.1), drawing with silverpoint 0.10.1. The next version draws with 0.11.2
-and takes `@silverpoint/embed` from npm instead of vendoring it (VOL-D1 resolved). The ledger and the deviations (VOL-D1..D5) are in `specs/tasks.md`.
+Every task, VOL-T-01..09, is done. `volto-silverpoint` is on npm with provenance, on Volto 18 (18.36.0)
+and 19 (19.8.1): 0.1.0 (2026-11-28, silverpoint 0.10.1, `@silverpoint/embed` vendored) and 0.2.0
+(2026-11-28, silverpoint 0.11.2, `@silverpoint/embed` from npm: VOL-D1 resolved). The ledger and the deviations (VOL-D1..D5) are in `specs/tasks.md`.
 
 ```sh
 make install
