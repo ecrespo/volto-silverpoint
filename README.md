@@ -99,8 +99,8 @@ and stays untouched. `make clean install` goes back to Volto 19.
 
 ```sh
 cd packages/volto-silverpoint
-pnpm generate        # schema fragments, messages, lazy chart map and catalogs, from vendor/embed/host-catalog.json
-pnpm check           # the generated files are current (H-3); vendor/embed matches VENDORED.json (H-2)
+pnpm generate        # schema fragments, messages, lazy chart map and catalogs, from @silverpoint/embed/host-catalog.json
+pnpm check           # the generated files are current (H-3); every @silverpoint/* is silverpoint.engine (H-2)
 pnpm typecheck       # tsc --noEmit, strict
 pnpm conformance     # silverpoint's conformance kit through the module entry the add-on resolves
 pnpm test            # Vitest, with Volto's configuration
@@ -129,11 +129,11 @@ template's `main.yml`.
 
 ### The engine
 
-The chart components come from `@silverpoint/react` 0.10.1 on npm. The binding (`specFromTable`),
-the host catalog and the conformance kit come from `@silverpoint/embed` 0.10.1, vendored unmodified
-in `packages/volto-silverpoint/vendor/embed/` with SHA-384 digests in `VENDORED.json` until it is on
-npm (VOL-D1). To update both, run `node scripts/vendor.mjs X.Y.Z` (or `--from PATH`), bump
-`@silverpoint/*` and `silverpoint.engine` in `package.json`, then run `pnpm generate`. Every list in
+The chart components come from `@silverpoint/react` 0.11.2 on npm. The binding (`specFromTable`),
+the host catalog and the conformance kit come from `@silverpoint/embed` 0.11.2, also on npm. To
+update, set every `@silverpoint/*` dependency and `silverpoint.engine` (and `silverpoint.line`) in
+`package.json` to the new version, run `pnpm install`, then `pnpm generate`; `pnpm check` fails while
+any of them, or the installed packages, differ. Every list in
 the sidebar is generated: none is typed by hand.
 
 ### Specs

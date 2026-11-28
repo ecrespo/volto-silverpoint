@@ -19,7 +19,8 @@ the four files are its split, unchanged.
 ## Status
 
 Every task, VOL-T-01..09, is done. `volto-silverpoint@0.1.0` is on npm with provenance (2026-11-28), on
-Volto 18 (18.36.0) and 19 (19.8.1). The ledger and the deviations (VOL-D1..D5) are in `specs/tasks.md`.
+Volto 18 (18.36.0) and 19 (19.8.1), drawing with silverpoint 0.10.1. The next version draws with 0.11.2
+and takes `@silverpoint/embed` from npm instead of vendoring it (VOL-D1 resolved). The ledger and the deviations (VOL-D1..D5) are in `specs/tasks.md`.
 
 ```sh
 make install
@@ -49,10 +50,10 @@ workflow file breaks publishing until the npm setting is changed to match.
   errors shown in the block), `View` (`useFileTable`, the binding, `ChartFrame`), `schema.ts`,
   `binding.ts` (`preselect`, `specOf`), `table.ts` (CSV/JSON parsing, `ROW_CAP` 2,000).
 - `*.generated.ts`, `locales/*.po`, `locales/volto.pot`: written by `pnpm generate` from
-  `vendor/embed/host-catalog.json`. Never edit them; edit `scripts/make-schema.ts` or `locales/*.ui.json`
+  `@silverpoint/embed/host-catalog.json`. Never edit them; edit `scripts/make-schema.ts` or `locales/*.ui.json`
   / `locales/es.catalog.json` instead.
-- `vendor/embed/`: `@silverpoint/embed` vendored unmodified (VOL-D1). Change it only with
-  `scripts/vendor.mjs`.
+- `scripts/pins.mjs` (in `pnpm check`): every `@silverpoint/*` dependency, installed package and the
+  host catalog are `silverpoint.engine` (H-2). Bump them together.
 - `core/`: Volto's checkout (gitignored), made by `make install`.
 - The root `README.md` is the published one: release-it copies it into the package, so the package's own
   `README.md` is gitignored.
@@ -72,6 +73,8 @@ workflow file breaks publishing until the npm setting is changed to match.
 - jsdom 23 (Volto 18's test environment) has no `Blob.text()`. Read files with `FileReader`.
 - Serve Volto on :3000 for acceptance. The acceptance backend only allows CORS from that port.
 - Opening `/edit` locks a document: a test that edits uses its own page and unlocks it.
+- `~/.npmrc` sets `minimum-release-age=1440`: pnpm refuses a silverpoint release for its first 24 hours,
+  so a bump can be installed and verified only the day after it is published.
 - Don't `pkill -f "node build/server.js"` from a shell whose own command line contains that string.
 
 ## Working rules
@@ -79,6 +82,6 @@ workflow file breaks publishing until the npm setting is changed to match.
 - Test-first; every task and test cites the VOL-REQ it implements or verifies (H-7, H-8).
 - Every list of charts, roles, options and appearance values is generated from the pinned
   `host-catalog.json`, with a `--check` CI runs (H-3). Nothing in those lists is typed by hand.
-- The engine is one pinned version of one silverpoint line, verified against `integrity.json` (H-2);
-  the hosts kit is the zip attached to each silverpoint GitHub release.
+- The engine is one pinned version of one silverpoint line (H-2): exact `@silverpoint/*` versions, their
+  tarballs checked by `pnpm-lock.yaml`'s integrity hashes, their agreement by `scripts/pins.mjs`.
 - Specs and code are written in English.

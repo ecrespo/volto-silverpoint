@@ -1357,17 +1357,20 @@ importers:
         specifier: ^5.16.4
         version: 5.16.7(react@18.2.0)
       '@silverpoint/core':
-        specifier: 0.10.1
-        version: 0.10.1
+        specifier: 0.11.2
+        version: 0.11.2
+      '@silverpoint/embed':
+        specifier: 0.11.2
+        version: 0.11.2
       '@silverpoint/fonts':
-        specifier: 0.10.1
-        version: 0.10.1
+        specifier: 0.11.2
+        version: 0.11.2
       '@silverpoint/grounds':
-        specifier: 0.10.1
-        version: 0.10.1
+        specifier: 0.11.2
+        version: 0.11.2
       '@silverpoint/react':
-        specifier: 0.10.1
-        version: 0.10.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+        specifier: 0.11.2
+        version: 0.11.2(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       react:
         specifier: ^18.2.0
         version: 18.2.0
@@ -3624,20 +3627,23 @@ packages:
   '@seznam/compose-react-refs@1.0.6':
     resolution: {integrity: sha512-izzOXQfeQLonzrIQb8u6LQ8dk+ymz3WXTIXjvOlTXHq6sbzROg3NWU+9TTAOpEoK9Bth24/6F/XrfHJ5yR5n6Q==}
 
-  '@silverpoint/core@0.10.1':
-    resolution: {integrity: sha512-t4VRx3Zk7842QRWNSa70dIUvs0MgQ1zN0D4RkNI+GxqgMAtY2fqQsyqYoziVZCvZz1EpJQafq6QjtyltAjnBgA==}
+  '@silverpoint/core@0.11.2':
+    resolution: {integrity: sha512-MIULIEEEwqOGQWSNmNVAqqfDLDrZiRfeIOOotVstyivf6o1DM8uabzAc+HxGQCuefefa5kdtQSsTnhf0XFhwqA==}
 
-  '@silverpoint/fonts@0.10.1':
-    resolution: {integrity: sha512-HBVMpW5y2mOMMPkgG/4HDqxm5KNRSQFoWhUmlCWKTXKwH+vbn7Jpvleh4tL0/kB55CI1IaQxk6HhGwYXKISpRQ==}
+  '@silverpoint/embed@0.11.2':
+    resolution: {integrity: sha512-kaLz+0fKbMk/YgmzF6lMABc79nM0VNuAkMir7FnuYCVwLsBEYNST0w/QV40vLllB4BG2h6kNucsmUEpyYZpY4Q==}
 
-  '@silverpoint/grounds@0.10.1':
-    resolution: {integrity: sha512-aD4Y+wmFg1kqreVLhun6UQX2lE6is0BZEEOd3rMTfm9VD6MTvlkgcWHSR4mJCSxtpXjRKaRzVQOijl0hSJDw9g==}
+  '@silverpoint/fonts@0.11.2':
+    resolution: {integrity: sha512-i6bfVDsUqi0G6uJdeaBiGkamTNdVqKQ6g8OmrExvczvnAmzNQjsleOHqo3HJW0cbscXZcCUt/WUasr6qZVTsiA==}
 
-  '@silverpoint/react@0.10.1':
-    resolution: {integrity: sha512-WUmyRNpJDp2XDnqm/ALg+KMcviraGXrBHWEQfm8eqvwUAfzkOgj96ajbXBd7AnkRm+8ywuOUarqtaivzrF6yBg==}
+  '@silverpoint/grounds@0.11.2':
+    resolution: {integrity: sha512-0sIKr0tPqAKu5FKbHf+K9Dqp/Zup2q3FAze54rNRoL8RfwIbk+mNQzBOBCXtaeQUrRKYNqfz6jsy8wDWjW5wgA==}
+
+  '@silverpoint/react@0.11.2':
+    resolution: {integrity: sha512-RSDnjTyOze/k5OXtcfBrtM0aD7fDVPicIzBKlJMxOLzxcX88rOvtQqHo4GBSez6LW1wDErBxsJSV6zTkh+MKTQ==}
     peerDependencies:
       '@knight-lab/timelinejs': ^3.9.13
-      '@silverpoint/marp': 0.10.1
+      '@silverpoint/marp': 0.11.2
       react: ^18.2.0 || ^19.0.0
       react-dom: ^18.2.0 || ^19.0.0
     peerDependenciesMeta:
@@ -13402,23 +13408,28 @@ snapshots:
 
   '@seznam/compose-react-refs@1.0.6': {}
 
-  '@silverpoint/core@0.10.1':
+  '@silverpoint/core@0.11.2':
     dependencies:
       d3-chord: 3.0.2
       d3-scale: 4.0.3
       d3-shape: 3.2.1
 
-  '@silverpoint/fonts@0.10.1': {}
-
-  '@silverpoint/grounds@0.10.1':
+  '@silverpoint/embed@0.11.2':
     dependencies:
-      '@silverpoint/core': 0.10.1
+      '@silverpoint/core': 0.11.2
+      '@silverpoint/grounds': 0.11.2
+
+  '@silverpoint/fonts@0.11.2': {}
+
+  '@silverpoint/grounds@0.11.2':
+    dependencies:
+      '@silverpoint/core': 0.11.2
       roughjs: 4.6.6
 
-  '@silverpoint/react@0.10.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+  '@silverpoint/react@0.11.2(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
-      '@silverpoint/core': 0.10.1
-      '@silverpoint/grounds': 0.10.1
+      '@silverpoint/core': 0.11.2
+      '@silverpoint/grounds': 0.11.2
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
