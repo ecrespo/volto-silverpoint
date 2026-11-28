@@ -25,9 +25,11 @@ that build served by `node build/server.js` and a Plone 6.1 backend with `plone.
 
 ### Deviations — to review
 
-- **VOL-D1 — the binding comes from `@silverpoint/embed` vendored in `vendor/embed`** (with
-  `VENDORED.json` digests, checked by `pnpm check`), because the package is not on npm yet; the chart
-  itself is drawn by `@silverpoint/react` 0.10.1 from npm.
+- **VOL-D1 — the binding comes from `@silverpoint/embed` vendored in `vendor/embed`.** *(Resolved
+  2026-11-28: `@silverpoint/embed` is on npm and is a dependency, at 0.11.2 like every `@silverpoint/*`;
+  `vendor/embed` and `scripts/vendor.mjs` are gone, and `pnpm check` runs `scripts/pins.mjs` for H-2.)*
+  It was vendored with `VENDORED.json` digests, checked by `pnpm check`, while the package was not on
+  npm; the chart itself was drawn by `@silverpoint/react` 0.10.1 from npm.
 - **VOL-D2 — acceptance tests are Playwright, not Cypress.** The template's Cypress setup is kept but
   unused; `acceptance/` holds a Playwright config, run in CI by the `silverpoint` workflow against a
   Plone robot-server (`VOLTO_ROBOT_TESTING`) and Volto's production server.

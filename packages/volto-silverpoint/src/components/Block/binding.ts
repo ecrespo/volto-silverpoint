@@ -1,7 +1,7 @@
 // VOL-REQ-004, -005, -007: the block's data as the binding specFromTable takes, the spec it gives,
 // and the roles a fresh table can fill on its own.
-import { specErrorMessage } from '../../../vendor/embed/index.js';
-import { specFromTable } from '../../../vendor/embed/hosts.js';
+import { specErrorMessage } from '@silverpoint/embed';
+import { specFromTable } from '@silverpoint/embed/hosts';
 import { FRAGMENTS } from '../../schema.generated';
 import type { BlockData, Row, Table } from '../../types';
 

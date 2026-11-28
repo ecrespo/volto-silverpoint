@@ -1,7 +1,12 @@
 // VOL-REQ-009 (VOL-T-07): every key of the pinned catalog and every block string has en and es.
 import { readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { describe, expect, test } from 'vitest';
 import { catalogKeys } from '../scripts/catalog-keys.ts';
+
+const CATALOG = createRequire(import.meta.url).resolve(
+  '@silverpoint/embed/host-catalog.json',
+);
 
 const entries = (path: string) =>
   Object.fromEntries(
@@ -12,9 +17,7 @@ const entries = (path: string) =>
 
 describe('localisation', () => {
   test('every catalog key and block string has an English and a Spanish entry', () => {
-    const catalog = JSON.parse(
-      readFileSync('vendor/embed/host-catalog.json', 'utf8'),
-    );
+    const catalog = JSON.parse(readFileSync(CATALOG, 'utf8'));
     const keys = [
       ...Object.keys(catalogKeys(catalog)),
       ...Object.keys(JSON.parse(readFileSync('locales/en.ui.json', 'utf8'))),

@@ -1,4 +1,4 @@
-# The add-on's own gates, beside the template's Main CI: the generated files, the vendored engine,
+# The add-on's own gates, beside the template's Main CI: the generated files, the engine pins,
 # the conformance kit (VOL-REQ-011), and the acceptance tests in a running Volto (VOL-T-08) — on Volto 19
 # (the lockfile's) and Volto 18 (VOL-T-02; `make install-volto18`, resolved without the lockfile).
 name: silverpoint
