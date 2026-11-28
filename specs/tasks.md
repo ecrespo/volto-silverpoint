@@ -12,7 +12,7 @@
 - [x] **VOL-T-06** View component, lazy charts, sizing. *VOL-REQ-005*
 - [x] **VOL-T-07** i18n (en, es), keyed on the host catalog's stable ids (silverpoint OQ-H4: hosts translate); a test fails when a key of the pinned catalog has no `en` or `es` entry. *VOL-REQ-009*
 - [x] **VOL-T-08** Acceptance tests: SSR and hydration, keyboard, axe; the kit. *VOL-REQ-006, VOL-REQ-010, VOL-REQ-011, H-4, H-5*
-- [ ] **VOL-T-09** README; release `0.1.0` with provenance. *(README done 2026-11-27; the release is open.)*
+- [x] **VOL-T-09** README; release `0.1.0` with provenance. *(Done 2026-11-28.)*
 
 ## Ledger (2026-11-21)
 
@@ -42,7 +42,7 @@ that build served by `node build/server.js` and a Plone 6.1 backend with `plone.
 
 ### Open
 
-- VOL-T-09's release: `0.1.0` to npm with provenance (needs the package's trusted publisher).
+None.
 
 ## Ledger (2026-11-27)
 
@@ -74,6 +74,17 @@ and so discriminated unions don't narrow. Babel compiles the add-on, so the buil
   test found it: the unit tests mock `BlockDataForm`.
 - **`tsc` is a gate.** `strict` is on, `pnpm typecheck` runs in CI, and `@types/loadable__component` is a
   devDependency. 0 errors on both lines.
+
+## Ledger (2026-11-28)
+
+- **VOL-T-09 — done.** `volto-silverpoint@0.1.0` is on npm, published by `.github/workflows/release.yml`
+  from the GitHub release `0.1.0`, with SLSA v1 provenance (Sigstore logIndex 4152738709). The
+  published tarball's shasum is `bd1b9291…`, the same as the one CI built.
+- Publishing now uses npm's trusted publishing (`ecrespo` / `volto-silverpoint` / `release.yml`, no
+  environment). The `NPM_TOKEN` secret and its npm token are deleted. The next release is the first
+  publish by OIDC.
+- The GitHub Actions bumps (checkout v7, setup-node v7, setup-uv v7, pnpm/action-setup v6) are merged.
+  Dependabot labels its PRs `skip changelog`, which the template's Changelog workflow skips.
 
 ## Open questions
 
