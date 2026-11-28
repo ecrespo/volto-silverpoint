@@ -1,0 +1,61 @@
+# The add-on's own gates, beside the template's Main CI: the generated files, the vendored engine,
+# the conformance kit (VOL-REQ-011), and the acceptance tests in a running Volto (VOL-T-08) — on Volto 19
+# (the lockfile's) and Volto 18 (VOL-T-02; `make install-volto18`, resolved without the lockfile).
+name: silverpoint
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        volto: ['19', '18']
+    name: checks (Volto ${{ matrix.volto }})
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: make ${{ matrix.volto == '18' && 'install-volto18' || 'install' }}
+      - working-directory: packages/volto-silverpoint
+        run: pnpm check && pnpm typecheck && pnpm conformance && pnpm test
+      - run: pnpm lint
+
+  acceptance:
+    runs-on: ubuntu-latest
+    needs: checks
+    strategy:
+      fail-fast: false
+      matrix:
+        volto: ['19', '18']
+    name: acceptance (Volto ${{ matrix.volto }})
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - run: make ${{ matrix.volto == '18' && 'install-volto18' || 'install' }} && pnpm build
+      - name: Plone backend with plone.volto (acceptance server)
+        run: |
+          uv venv /tmp/backend
+          VIRTUAL_ENV=/tmp/backend uv pip install Products.CMFPlone plone.volto plone.restapi plone.app.robotframework -c https://dist.plone.org/release/6.1-latest/constraints.txt
+          ZSERVER_PORT=55001 CONFIGURE_PACKAGES=plone.app.contenttypes,plone.restapi,plone.volto,plone.volto.cors \
+          APPLY_PROFILES=plone.app.contenttypes:plone-content,plone.restapi:default,plone.volto:default \
+          nohup /tmp/backend/bin/robot-server plone.app.robotframework.testing.VOLTO_ROBOT_TESTING > backend.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf -u admin:secret -H "Accept: application/json" http://127.0.0.1:55001/plone > /dev/null && break; sleep 3; done
+      - name: Volto, production build, server-rendered
+        working-directory: core/packages/volto
+        run: |
+          RAZZLE_API_PATH=http://127.0.0.1:55001/plone PORT=3000 NODE_ENV=production nohup node build/server.js > volto.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:3000/ > /dev/null && break; sleep 2; done
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test -c acceptance/playwright.config.ts

@@ -1,0 +1,43 @@
+# VOL-T-09: publish volto-silverpoint to npm with provenance when a GitHub release is published.
+# The release's tag is the version (release-it's tagName, e.g. `0.1.0`) and must match package.json.
+# Needs the NPM_TOKEN secret until the package has npm's trusted publishing set up for this workflow.
+name: release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+  id-token: write # npm provenance (OIDC)
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          ref: ${{ github.event.release.tag_name }}
+      - uses: pnpm/action-setup@fc06bc1257f339d1d5d8b3a19a8cae5388b55320 # v4.4.0
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+      - name: The tag is the package's version
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          version=$(node -p "require('./packages/volto-silverpoint/package.json').version")
+          test "$version" = "$TAG" || { echo "tag $TAG is not package.json $version"; exit 1; }
+      - run: make install
+      - name: The gates
+        working-directory: packages/volto-silverpoint
+        run: pnpm check && pnpm typecheck && pnpm conformance && pnpm test
+      - run: pnpm lint
+      - name: Pack (pnpm resolves workspace:* ranges) with the root README as the package's page
+        working-directory: packages/volto-silverpoint
+        run: cp ../../README.md . && pnpm pack --pack-destination "$RUNNER_TEMP"
+      - name: Publish with provenance
+        run: npm install -g npm@11.6.2 && npm publish "$RUNNER_TEMP"/volto-silverpoint-*.tgz --provenance --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
